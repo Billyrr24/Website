@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 const SHEET_ID = "Wallet Info (Sorted by VTRS)";
 const API_KEY = "";
@@ -57,6 +58,11 @@ const App = () => {
 
   return (
     <div style={{ padding: "20px", backgroundColor: "#121212", minHeight: "100vh" }}>
+      <nav style={{ textAlign: "center", marginBottom: "10px" }}>
+        <Link to="/governance" style={{ color: "#8ab4f8" }}>
+          Governance →
+        </Link>
+      </nav>
       <h2 style={{ color: "#ffffff", textAlign: "center" }}>Wallet Info Dashboard</h2>
       <table style={tableStyle}>
         <thead>

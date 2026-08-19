@@ -1,0 +1,18 @@
+{
+  "name": "vscango-governance-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Indexes Vitreus (VTRS) on-chain governance data (Democracy, Preimage, Council, TechnicalCommittee, Treasury, Elections, Bounties), decodes every preimage/call, and serves the results over a small HTTP API for the vscango.com governance page.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@polkadot/api": "^15.9.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
